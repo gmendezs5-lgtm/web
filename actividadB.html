@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compras Simples</title>
+  <link rel="icon" href="imagen_billetes_monedas/bolsa.webp" type="favicon.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header>
+    <h1>¡Hagamos Compras!</h1>
+    <button class="audio-btn" onclick="document.getElementById('compra').play()">🔊</button>
+    <audio id="compra" src="audios/comprasActividadB.mp3"></audio>
+    <p>Selecciona el billete correcto para pagar cada producto.</p>
+  </header>
+
+
+
+  <main>
+    <!--  Sección de productos -->
+    <section class="productos-container">
+
+
+      <!-- Producto #1 -->
+      <div class="producto">
+        <!--imagen del producto -->
+        <img src="imagen_billetes_monedas/jugo.jpg" alt="Jugo" class="producto-img">
+        <h2>Jugo</h2>
+        <p>Precio: Q5</p>
+
+        <!--Opciones de billetes a escoger-->
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+      <!-- Producto #2 -->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/galletas.jpg" alt="Galletas" class="producto-img">
+        <h2>Galletas</h2>
+        <p>Precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>
+
+      <!-- Producto #3 -->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/juguete.jpg" alt="Juguete" class="producto-img">
+        <h2>Juguete de acción Superman</h2>
+        <p>Precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+        </div>
+      </div>
+
+
+      <!-- Producto #4 -->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/PaletaDeDulce.jpg" alt="PaletaDeDulce" class="producto-img">
+        <h2>Paleta De Caramelo</h2>
+        <p>precio: Q1</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/25 centavos.jpg" alt="Q0.25" class="billete" data-value="0.25">
+          <img src="imagen_billetes_monedas/1 quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/50 centavos.jpg" alt="Q0.50" class="billete" data-value="0.50">
+        </div>
+      </div>
+
+      <!--Producto #5-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/crayones.webp" alt="crayones" class="producto-img">
+        <h2>Crayones</h2>
+        <p>precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>
+
+      <!--Producto #6-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/cuaderno...jpg" alt="cuaderno" class="producto-img">
+        <h2>Cuaderno</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>
+
+      <!--Producto #7-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/mochila.jpg" alt="mochila" class="producto-img">
+        <h2>Mochila</h2>
+        <p>precio: Q100</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+        </div>
+      </div>
+
+
+
+      <!--Producto #8-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/unHelado.jpg" alt="helado" class="producto-img">
+        <h2>Paleta de Helado</h2>
+        <p>precio: Q1</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/1 quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/50 centavos.jpg" alt="Q0.50" class="billete" data-value="0.50">
+          <img src="imagen_billetes_monedas/25 centavos.jpg" alt="Q0.25" class="billete" data-value="0.25">
+        </div>
+      </div>
+
+
+      <!--Producto #9-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/yoyo.jpg" alt="yoyo" class="producto-img">
+        <h2>Yoyo</h2>
+        <p>precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+
+      <!--Producto #10
+      <div class="producto">
+        <img src="imagen_billetes_monedas/camionsito.png" alt="camión" class="producto-img">
+        <h2>Camión</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+        </div>
+      </div>-->
+
+
+
+      <!--Producto #11-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/billetera.jpg" alt="billetera" class="producto-img">
+        <h2>Billetera de Spider-Man</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+        </div>
+      </div>
+
+
+      <!--Producto #12
+      <div class="producto">
+        <img src="imagen_billetes_monedas/deNaranja.jpg" alt="juguito" class="producto-img">
+        <h2>Jugo de Naranja</h2>
+        <p>precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>-->
+
+      <!--Producto #13
+      <div class="producto">
+        <img src="imagen_billetes_monedas/taza.jpg" alt="taza" class="producto-img">
+        <h2>Taza de Spider-Man</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+        </div>
+      </div>-->
+
+      <!--Producto #14-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/BBAlon.png" alt="balon" class="producto-img">
+        <h2>Balon de Fútbol</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+        </div>
+      </div>
+
+      <!--Producto #15-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/minecraft.jpg" alt="gorra" class="producto-img">
+        <h2>Gorra</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+      <!--Producto #16-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/MAAAN.jpg" alt="sueter" class="producto-img">
+        <h2>Suéter de Batman</h2>
+        <p>precio: Q100</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+        </div>
+      </div>
+
+
+      <!--Producto #17-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/libro.jpg" alt="libro" class="producto-img">
+        <h2>Libro de Cuentos</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+      <!--Producto #18
+      <div class="producto">
+        <img src="imagen_billetes_monedas/peluche sonic.jpg" alt="peluche" class="producto-img">
+        <h2>Peluche de Sonic</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>-->
+  
+
+      <!--Producto #19-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/tenisss.jpg" alt="tenis" class="producto-img">
+        <h2>Tenis con luces</h2>
+        <p>precio: Q200</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+        </div>
+      </div>
+
+
+      <!--Producto #20-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/trompo.jpg" alt="trompo" class="producto-img">
+        <h2>Trompo de madera</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+        </div>
+      </div>
+
+
+      <!--Producto #21
+      <div class="producto">
+        <img src="imagen_billetes_monedas/venom.jpg" alt="venom" class="producto-img">
+        <h2>Sueter Spider-Man Venom</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+        </div>
+      </div>-->
+
+
+      <!--Producto #22-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/muñeca.jpg" alt="muñeca" class="producto-img">
+        <h2>muñeca clásica de Elsa</h2>
+        <p>precio: Q100</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+        </div>
+      </div>
+
+      <!--Producto #23-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/guantes.jpg" alt="guantes" class="producto-img">
+        <h2>Guantes</h2>
+        <p>precio: Q5</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+      <!--Producto #24
+      <div class="producto">
+        <img src="imagen_billetes_monedas/canicas.jpg" alt="canicas" class="producto-img">
+        <h2>Bolsa de Canicas</h2>
+        <p>precio: Q5</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>-->
+
+
+      <!--Producto #25-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/lala.jpg" alt="lala" class="producto-img">
+        <h2>Yoghurt de fresa</h2>
+        <p>precio: Q5</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+
+      <!--Producto #26-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/calcetines.jpg" alt="calcetines" class="producto-img">
+        <h2>Set de calcetines Superman</h2>
+        <p>precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+
+      <!--Producto #27-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/set de cocina.jpg" alt="cocina" class="producto-img">
+        <h2>Set de cocina para niñas</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+        </div>
+      </div>
+
+      <!--Producto #28-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/dinosaurio.jpg" alt="dinosaurio" class="producto-img">
+        <h2>T-Rex a control remoto</h2>
+        <p>precio: Q200</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+        </div>
+      </div>
+
+
+
+      <!--Producto #29
+      <div class="producto">
+        <img src="imagen_billetes_monedas/tijeras.jpg" alt="tijeras" class="producto-img">
+        <h2>Tijeras</h2>
+        <p>precio: Q10</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Q5" class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Q1" class="billete" data-value="1">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>-->
+
+
+      <!--Producto #30-->
+      <!--<div class="producto">
+        <img src="imagen_billetes_monedas/carro de control.jpg" alt="carro" class="producto-img">
+        <h2>Carro de juguete a control remoto</h2>
+        <p>precio: Q200</p>-->
+
+        <!--<div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+        </div>
+      </div>-->
+
+      <!--Producto #31-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/psitola.png" alt="pistola" class="producto-img">
+        <h2>Pistola de agua</h2>
+        <p>precio: Q20</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+        </div>
+      </div>
+
+      <!--Producto #32-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/reloj digital.jpg" alt="reloj" class="producto-img">
+        <h2>Reloj Digital</h2>
+        <p>precio: Q200</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Q100" class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Q200" class="billete" data-value="200">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+        </div>
+      </div>
+
+
+      <!--Producto #33-->
+      <div class="producto">
+        <img src="imagen_billetes_monedas/Audifonos.jpg" alt="Audifonos" class="producto-img">
+        <h2>Audifonos</h2>
+        <p>precio: Q50</p>
+
+        <div class="billetes-opciones">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Q50" class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Q10" class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Q20" class="billete" data-value="20">
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <!--Funcion para que salga audion cuando el puntero pase sobre el boton de volver al inicio-->
+  <div class="botones">
+  <button 
+    class="btn" 
+    id="reiniciar"
+    onmouseenter="document.getElementById('audioReintentar').play()" 
+    onmouseleave="document.getElementById('audioReintentar').pause(); document.getElementById('audioReintentar').currentTime = 0;">
+    Volver a intentar 🔊
+  </button>
+  <audio id="audioReintentar" src="audios/volverAintentar.mp3"></audio>
+
+  <a href="index.html" class="btn volver"
+    onmouseenter="document.getElementById('volv').play()"
+    onmouseleave="document.getElementById('volv').pause(); document.getElementById('volv').currentTime = 0;">
+    Volver al inicio 🔊
+    <audio id="volv" src="audios/volver...mp3"></audio>
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+  <!--Audios indicando si está (bien o mal)-->
+  <audio id="sound-correct" src="audios/victoria.mp3"></audio>
+  <audio id="sound-error" src="audios/derrota.mp3"></audio>
+
+  <!--Script principal -->
+  <script src="scriptActividadB.js"></script>
+</body>
+</html>

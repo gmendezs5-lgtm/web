@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Educación Financiera</title>
+  <link rel="icon" href="imagen_billetes_monedas/bolsa.webp" type="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>¡Aprendamos a Reconocer el Dinero!</h1>
+    <button class="audio-btn" onclick="document.getElementById('audioBienvenida').play()">🔊</button>
+    <audio id="audioBienvenida" src="audios/bienvenida.mp3"></audio>
+  </header>
+
+
+  <main>
+    <!-- Aquí puedes poner imágenes llamativas (monedas/billetes) -->
+    <div class="zona-billetes">
+      <div class="imagenes-inicio">
+        <img src="imagen_billetes_monedas/un quetzal.jpg" alt="Billete de Q1">
+        <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Billete de Q5">
+        <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Billete de Q5">
+        <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Billete de Q100">
+      </div>
+    </div>
+
+
+    <!-- Botones principales -->
+  <div class="botones">
+    <a href="billetes.html" class="btn" data-audio="audios/billetesymonedas.mp3">Reconocer los billetes y monedas</a>
+    <a href="actividadA.html" class="btn" data-audio="audios/actividadA.mp3">Actividad A</a>
+    <a href="actividadB.html" class="btn" data-audio="audios/actividadB.mp3">Actividad B</a>
+    <a href="actividadC.html" class="btn" data-audio="audios/actividadC.mp3">Actividad C</a>
+  </div>
+
+</main>
+
+
+  <!-- Audio al pasar el puntero sobre los botones -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const botones = document.querySelectorAll(".botones .btn");
+
+    botones.forEach(boton => {
+      // Crea un nuevo elemento <audio> para cada botón
+      const audio = new Audio(boton.dataset.audio);
+        /*cuando el puntero entra sobre el botón → reproduce el audio desde el inicio.*/
+      boton.addEventListener("mouseenter", () => {
+        audio.currentTime = 0;
+        audio.play();
+      });
+        /*cuando el puntero sale del botón → detiene y reinicia el audio.*/
+      boton.addEventListener("mouseleave", () => { 
+        audio.pause();
+        audio.currentTime = 0;
+      });
+    });
+  });
+</script>
+
+  <footer>
+    <p>Méndez Simón Jackson</p> 
+  </footer>
+</body>
+</html>

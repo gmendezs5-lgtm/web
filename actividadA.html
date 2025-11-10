@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emparejar Billetes</title>
+  <link rel="icon" href="imagen_billetes_monedas/bolsa.webp" type="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Emparejar Billetes</h1>
+    <button class="audio-btn" onclick="document.getElementById('emparejar').play()">🔊</button>
+    <audio id="emparejar" src="audios/emparejarbillete.mp3"></audio>
+  </header>
+
+  <main>
+    <h2>Arrastra el valor correcto hacia el billete correspondiente </h2>
+
+    <div class="actividadA-container">
+      <!-- Columna de billetes -->
+      <div class="billetes-columna">
+        <div class="billete" data-value="5">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Billete de Q5">
+        </div>
+        
+        <div class="billete" data-value="10">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Billete de Q10">
+        </div>
+        
+        <div class="moneda" data-value="0.50">
+          <img src="imagen_billetes_monedas/50 centavos.jpg" alt="Moneda de Q0.50">
+        </div>
+        
+        <div class="billete" data-value="20">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Billete de Q20">
+        </div>
+        
+        <div class="billete" data-value="200">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Billete de Q200">
+        </div>
+        
+        <div class="moneda" data-value="0.25">
+          <img src="imagen_billetes_monedas/25 centavos.jpg" alt="Moneda de Q0.25">
+        </div>
+
+        <div class="billete" data-value="50">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Billete de Q50">
+        </div>
+        
+        <div class="billete" data-value="100">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Billete de Q100">
+        </div>
+
+        <div class="moneda" data-value="1">
+          <img src="imagen_billetes_monedas/1 quetzal.jpg" alt="Moneda de Q1">
+        </div>
+
+      </div>
+
+      <!-- Columna de valores -->
+      <div class="valores-columna">
+        <div class="valor" draggable="true" data-value="10">Q10</div>
+        <div class="valor" draggable="true" data-value="1">Q1</div>
+        <div class="valor" draggable="true" data-value="20">Q20</div>
+        <div class="valor" draggable="true" data-value="0.50">Q0.50</div>
+        <div class="valor" draggable="true" data-value="200">Q200</div>
+        <div class="valor" draggable="true" data-value="50">Q50</div>
+        <div class="valor" draggable="true" data-value="0.25">Q0.25</div>
+        <div class="valor" draggable="true" data-value="100">Q100</div>
+        <div class="valor" draggable="true" data-value="5">Q5</div>
+      </div>
+    </div>
+
+
+    
+    <!-- funcion que agrega audios a las opciones de volver a intentar o volver al inicio -->
+    <div class="botones">
+      <button 
+        class="btn" 
+        id="reiniciar"
+        onmouseenter="document.getElementById('audioReintentar').play()" 
+        onmouseleave="document.getElementById('audioReintentar').pause(); document.getElementById('audioReintentar').currentTime = 0;">
+        Volver a intentar🔊
+      </button>
+      <audio id="audioReintentar" src="audios/volverAintentar.mp3"></audio>
+        
+      <a href="index.html" class="btn volver"
+        onmouseenter="document.getElementById('volv').play()"
+        onmouseleave="document.getElementById('volv').pause(); document.getElementById('audioHover').currentTime = 0;">
+        Volver al inicio 🔊
+        <audio id="volv" src="audios/volver...mp3"></audio>
+      </a>
+
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+
+  <!-- Audio -->
+   <audio id="bien" src="audios/victoria.mp3"></audio>
+   <audio id="mal" src="audios/derrota.mp3"></audio>
+
+</body>
+</html>

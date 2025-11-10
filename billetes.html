@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billetes y Monedas</title>
+  <link rel="icon" href="imagen_billetes_monedas/bolsa.webp" type="favicon.png">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Reconociendo Billetes y Monedas</h1>
+    <button class="audio-btn" onclick="document.getElementById('audioReconocer').play()">🔊</button>
+    <audio id="audioReconocer" src="audios/reconocer.mp3"></audio>
+  </header>
+
+  <main>
+    <section class="zona-billetes">
+      <h2    
+        onmouseenter="document.getElementById('audioTitulo').play()" 
+        onmouseleave="document.getElementById('audioTitulo').pause(); document.getElementById('audioTitulo').currentTime = 0;">
+        BILLETES
+      </h2>
+      <audio id="audioTitulo" src="audios/billetes.mp3"></audio>
+
+      <div class="items">
+        <div class="item">
+          <img src="imagen_billetes_monedas/5 quetzales.jpg" alt="Billete de Q5">
+          <button class="audio-btn" onclick="document.getElementById('audio5').play()">Escuchar🔊</button>
+          <audio id="audio5" src="audios/cinco quetzales.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/10 quetzales.jpg" alt="Billete de Q10">
+          <button class="audio-btn" onclick="document.getElementById('audio10').play()">Escuchar🔊</button>
+          <audio id="audio10" src="audios/diez quetzales.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/20 quetzales.jpg" alt="Billete de Q20">
+          <button class="audio-btn" onclick="document.getElementById('audio20').play()">Escuchar🔊</button>
+          <audio id="audio20" src="audios/veinte quetzales.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/50 quetzales.jpg" alt="Billete de Q50">
+          <button class="audio-btn" onclick="document.getElementById('audio50').play()">Escuchar🔊</button>
+          <audio id="audio50" src="audios/cincuenta quetzales.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/100 quetzales.jpg" alt="Billete de Q100">
+          <button class="audio-btn" onclick="document.getElementById('audio100').play()">Escuchar🔊</button>
+          <audio id="audio100" src="audios/cien quetzales.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/200 quetzales.jpg" alt="Billete de Q200">
+          <button class="audio-btn" onclick="document.getElementById('audio200').play()">Escuchar🔊</button>
+          <audio id="audio200" src="audios/doscientos quetzales.mp3"></audio>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="zona-monedas">
+      <h2 
+        onmouseenter="document.getElementById('audioTi').play()" 
+        onmouseleave="document.getElementById('audioTi').pause(); document.getElementById('audioTi').currentTime = 0;">
+        MONEDAS
+      </h2>
+      <audio id="audioTi" src="audios/monedasss.mp3"></audio>
+
+
+
+
+
+
+
+
+      <div class="items">
+        <div class="item">
+          <img src="imagen_billetes_monedas/25 centavos.jpg" alt="Moneda de Q25 centavos">
+          <button class="audio-btn" onclick="document.getElementById('audio25').play()">Escuchar🔊</button>
+          <audio id="audio25" src="audios/veinticinco centavos.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/50 centavos.jpg" alt="Moneda de Q50 centavos">
+          <button class="audio-btn" onclick="document.getElementById('audio60').play()">Escuchar🔊</button>
+          <audio id="audio60" src="audios/cincuenta centavos.mp3"></audio>
+        </div>
+        <div class="item">
+          <img src="imagen_billetes_monedas/1 quetzal.jpg" alt="Moneda de Q1">
+          <button class="audio-btn" onclick="document.getElementById('audio111').play()">Escuchar🔊</button>
+          <audio id="audio111" src="audios/un quetzal.mp3"></audio>
+        </div>
+      </div>
+    </section>
+
+    <!--Funcion para que salga audion cuando el puntero pase sobre el boton de volver al inicio-->
+    <a href="index.html" class="btn volver"
+      onmouseenter="document.getElementById('audioHover').play()"
+      onmouseleave="document.getElementById('audioHover').pause(); document.getElementById('audioHover').currentTime = 0;">
+      Volver al inicio 🔊
+    </a>
+
+    <audio id="audioHover" src="audios/volver...mp3"></audio>
+
+
+
+
+
+  </main>
+</body>
+</html>

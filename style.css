@@ -1,0 +1,697 @@
+/* Fondo principal */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #27EEF5;
+  color:black;
+  text-align: center;
+}
+
+
+
+/* Efecto de agrandamiento para el emoji de escuchar las instrucciones */
+.audio-btn {
+  font-size: 25px;               /* Tamaño grande para el emoji */
+  background-color: #27EEF5;     /* Color turquesa vibrante */
+  color: #000;                   /* Emoji en negro para contraste */
+  border: 4px solid #000;        /* Borde grueso y definido */
+  border-radius: 50px;           /* Bordes redondeados estilo burbuja */
+  padding: 10px 20px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #27EEF5;  /* Brillo alrededor */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.audio-btn:hover {
+  transform: scale(1.2);         /* Efecto de agrandamiento al pasar el puntero */
+  box-shadow: 0 0 25px #00f0ff;  /* Brillo más intenso */
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------- */
+
+/* Encabezados */
+header {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+h1, h2 {
+  color: orange; /* Color de nombre de cada producto de la actividad B y el encabezado de la actividad A*/
+  text-shadow: 2px 2px 8px rgba(0, 224, 255, 0.6);
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 10px 0;
+}
+
+/* Imágenes de inicio */
+.imagenes-inicio img {
+  width: 400px;
+  margin: 20px;
+  transition: transform 0.3s;
+}
+
+.imagenes-inicio img:hover {
+  transform: scale(1.5);
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  margin: 15px;
+  padding: 12px 25px;
+  background: black;
+  color: #27EEF5;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: black;
+  color: blueviolet;
+}
+
+/* Sección de billetes/monedas */
+.item {
+  margin: 20px;
+}
+
+.item img {
+  width: 120px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.audio-btn {
+  padding: 8px 15px;
+  background: #fff;
+  color: #27EEF5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.audio-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+
+/* Cuadro que encierra los billetes primera hoja */
+.zona-billetes {
+  background-color: rgba(255, 255, 255, 0.3); /* Fondo blanco semitransparente */
+  border: 3px solid white;                    /* Borde blanco */
+  border-radius: 15px;                        /* Esquinas redondeadas */
+  padding: 20px;
+  margin: 30px auto;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);    /* Sombra para resaltar el cuadro */
+}
+
+/* Cuadros que encierra a las monedas */
+.zona-billetes, .zona-monedas {
+  background-color: rgba(25, 25, 25, 0.6); /*Color para el fondo que encierra los billetes*/
+  border: 3px solid black;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 30px auto;
+  width: 85%;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* Títulos */
+.zona-billetes h2, .zona-monedas h2 {
+  color: black;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+  text-align: center;
+}
+
+/* Contenedor de imágenes */
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Cada elemento (billete o moneda) */
+.item {
+  background-color: grey; /*color para los contenedores de cada billete y moneda.*/
+  border-radius: 6px;
+  padding: 12px;
+  width: 280px; /* más ancho para mejorar la viciilidad */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Imágenes más grandes y visibles */
+.item img {
+  width: 110%;               /* Aumentamos ligeramente el ancho */
+  max-width: 280px;          /* Limite máximo para evitar que se desborde */
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+
+.item img:hover {
+  transform: scale(1.35);/* Aumentamos el tamaño de los billetes que se encuentran en el contenedor */
+  box-shadow: 0 0 15px #27EEF5;
+}
+
+
+/* Botones de audio */
+.audio-btn {
+  background-color: blueviolet;
+  color: wheat;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.audio-btn:hover {
+  background-color: #333;
+}
+
+
+/* -------------------------------------------------------------------------------------------------------------------------- */
+/*ACTIVIDAD A*/
+
+
+/* Contenedor principal */
+.actividadA-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 30px;
+}
+
+/* Columnas */
+.billetes-columna, .valores-columna {
+  background: rgba(25, 25, 25, 0.6);
+  padding: 20px;
+  border-radius: 15px;
+  width: 45%;
+  min-width: 280px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Billetes */
+.billete {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px auto;
+  width: 100%;
+  max-width: 220px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: border 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* TAMAÑO DE Billetes DENTRO DEL CONTENEDOR */
+.billete img {
+  width: 500%;
+  max-width: 280px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.billete img:hover {
+  transform: scale(1.05);
+}
+
+/* Monedas */
+.moneda img {
+  width: 210px;
+  border-radius: 100%;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.moneda img:hover,
+.billete img:hover {
+  transform: scale(1.1);
+}
+
+/* Valores */
+.valor {
+  background: linear-gradient(45deg, #27EEF5, #00c3ff);
+  color: red;
+  font-weight: bold;
+  margin: 20px auto;
+  padding: 14px 20px;
+  border-radius: 12px;
+  cursor: grab;
+  text-align: center;
+  font-size: 22px;
+  width: 120px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.valor:hover {
+  background: #000;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Botones  de audio y opciones para volver a la pagina principal*/
+.btn {
+  background-color: #000;
+  color: #27EEF5;
+  font-size: 18px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 220px;
+  margin: 10px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  background-color: blueviolet;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .actividadA-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .billetes-columna, .valores-columna {
+    width: 90%;
+    max-height: none;
+  }
+
+  .valor {
+    width: 80%;
+  }
+}
+
+.correcto {
+  animation: pulseGreen 0.5s ease;
+}
+
+.incorrecto {
+  animation: shakeRed 0.5s ease;
+}
+
+@keyframes pulseGreen {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shakeRed {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Acierto: borde verde brillante */
+.correcto {
+  animation: pulseGreen 0.6s ease;
+  box-shadow: 0 0 25px 10px #39FF14;
+  border: 4px solid #39FF14;
+  background-color: rgba(57, 255, 20, 0.1); /* verde limón suave de fondo */
+}
+
+/* Error: borde rojo brillante */
+.incorrecto {
+  animation: shakeRed 0.4s ease;
+  box-shadow: 0 0 30px 10px #FF3131; /* rojo neón más vibrante */
+  border: 4px solid #FF3131;         /* rojo fuego intenso */
+  background-color: rgba(255, 49, 49, 0.1); /* fondo rojizo suave para contraste */
+}
+
+
+
+
+/* Puntaje */
+#puntaje-container {
+  text-align: center;
+  font-size: 1.9em;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.mensaje-final {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: #000;
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 25px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+  opacity: 0;
+  transition: all 0.6s ease;
+  z-index: 9999;
+}
+
+.mensaje-final.visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+@keyframes confetiAnim {
+  0% { transform: translateY(-10px) rotate(0); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+
+
+
+
+
+
+
+/* -------------------------------------------------------------------------------------------------------------------------- */
+
+/* === ESTILOS ACTIVIDAD B === */
+h1 {
+  color: #b8ff39;
+  text-shadow: 2px 2px 10px rgba(184, 255, 57, 0.6);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.9rem; /* Aumenta el tamaño  de la instruccion en la actividad B */
+  color: #ffffff; 
+  margin-top: 10px;
+  text-align: center;
+  font-weight: 500; /* más grosor */
+}
+
+main p {
+  font-size: 1.4rem; /* Aumenta el tamaño  de los precios de la actividad B ejem... "precio: Q20" */
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 10px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+.producto {
+  background: rgba(25, 25, 25, 0.9);
+  color: #000;
+  border-radius: 20px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto-img {
+  width: 150px;
+  height: 220px; /* subir de px si  de desea ser más grande */
+  object-fit: cover; /* tambien se puede cambbiar a "contain" paraasegura que se vea completo sin deformarse */
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.billetes-opciones {
+  display: flex;
+  justify-content: center;
+  gap: 0.003px;
+  margin-top: 10px;
+}
+
+.billete {
+  width: 113px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.billete:hover {
+  transform: scale(1.2);
+  border-color: #0094ff;
+}
+
+
+/* ==== Efectos de acierto o error ==== */
+.correcto {
+  border-color: #f7d708 !important;
+  box-shadow: 0 0 25px 10px #fffb91;
+}
+
+.incorrecto {
+  border-color: #ff3b3b !important;
+  box-shadow: 0 0 25px 10px #ffb6b6;
+}
+
+@keyframes brillo-exito {
+  0% { box-shadow: 0 0 0px 0px #fff68f; }
+  100% { box-shadow: 0 0 25px 10px #fffb91; }
+}
+
+@keyframes brillo-error {
+  0% { box-shadow: 0 0 0px 0px #ffb6b6; }
+  100% { box-shadow: 0 0 25px 10px #ff8c8c; }
+}
+
+
+
+
+
+/* -------------------------------------------------------------------------------------------------------------------------- */
+/*ACTIVIDAD C*/
+
+/*  */
+.actividadC-container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.estatus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 1.8rem; /* 👈 Esto agranda las letras un poco */
+}
+
+
+.meta,
+.nivel,
+.puntaje {
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  font-weight: 700;
+  transition: all 0.03s ease;
+  cursor: pointer;
+}
+.meta:hover,
+.nivel:hover,
+.puntaje:hover {
+  background: green;
+  color: #fff;
+  transform: translateY(-5px) scale(1.05); /* se eleva y crece */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2); /* sombra más intensa */
+}
+
+
+
+.zona-suma {
+  min-height: 190px;
+  border: 3px dashed rgba(25, 25, 25, 0.9);
+  border-radius: 10px;
+  background: rgba(25, 25, 25, 0.5);
+  padding: px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.zona-suma.tocado {
+  box-shadow: 0 0 20px 6px #ffeb3b;
+}
+
+.zona-suma.error {
+  box-shadow: 0 0 20px 6px red;
+}
+
+.zona-suma .texto {
+  font-size: 1.9rem;
+  color: #fff;
+  padding: 6px 12px;
+}
+
+.total-acumulado {
+  margin-top: 8px;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.paleta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 19px;
+  padding: 12px;
+  background: rgba(25, 25, 25, 0.6); /*tamaño del contenedor de los billetes*/
+  border-radius: 12px;
+}
+
+.billete-item {
+  width: 130px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: grab;
+  background: #333;
+  padding: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease; /* 👈 suaviza el efecto */
+}
+
+.billete-item img {
+  max-width: 105%;
+  max-height: 105%;
+  display: block;
+  transition: all 0.3s ease; /* 👈 también suaviza la imagen */
+}
+
+.billete-item:hover {
+  transform: translateY(-5px) scale(1.09); /* 👈 se eleva y crece */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.50); /* 👈 sombra más fuerte */
+}
+
+.billete-item:hover img {
+  transform: scale(1.3); /* 👈 la imagen también se agranda un poquito */
+}
+
+
+.zona-suma .drop-billete {
+  width: 100px;
+  height: 46px;
+  margin: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.controles {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 18px;
+  background: #000;
+  color: #fff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* mensaje final y confeti */
+.mensaje-final {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: #000;
+  font-size: 1.5rem;
+  padding: 20px 30px;
+  border-radius: 14px;
+  z-index: 9999;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: all .4s ease;
+}
+
+.mensaje-final.visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* confeti minimal */
+.confeti {
+  position: fixed;
+  top: -20px;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  z-index: 9998;
+  pointer-events: none;
+}
+
+
